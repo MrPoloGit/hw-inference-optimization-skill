@@ -1,0 +1,11 @@
+{
+  "fmax_mhz": 300,
+  "macs_per_cycle": 512,
+  "mem_bw_gbs": 12.0,
+  "onchip_bytes": 4000000,
+  "layers": [
+    {"name": "conv1", "macs": 10838016, "weight_bytes": 1728, "act_in_bytes": 150528, "act_out_bytes": 401408, "weights_onchip": true},
+    {"name": "conv2", "macs": 115605504, "weight_bytes": 36864, "act_in_bytes": 401408, "act_out_bytes": 401408, "parallelism": 512},
+    {"name": "fc",    "macs": 4096000,   "weight_bytes": 4096000, "act_in_bytes": 4096, "act_out_bytes": 1000}
+  ]
+}
